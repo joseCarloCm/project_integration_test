@@ -1,0 +1,31 @@
+name: test_integration
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: '>=3.4.4 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  get_it: ^7.7.0
+  equatable: ^2.0.5
+  flutter_bloc: ^8.1.5
+  flutter_local_notifications: ^17.1.1
+  failures:
+    path: packages/failures
+  oxidized: ^6.1.0
+  elegant_notification: ^1.11.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  integration_test:
+    sdk: flutter
+  mocktail: ^1.0.3               
+  bloc_test: ^9.1.7             
+
+flutter:
+  uses-material-design: true
